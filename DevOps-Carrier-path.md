@@ -1,25 +1,25 @@
 SFia Level: Google and read It
 
- Interm L0
+ * Interm L0
 
- JuniorL1
+*  JuniorL1
 
- Middle L2
+*  Middle L2
 
- Senior L3/L4
+*  Senior L3/L4
 
     > Technical 
     > Management track
     > Consulting track 
 
 
- Expert/Architect L3/L4
+* Expert/Architect L3/L4
 
- Technical Lead/ Manager L3/L4
+*  Technical Lead/ Manager L3/L4
 
- Strategy Advisor/ Lead Advisor, Business Advisror Sills L3/L4
+*  Strategy Advisor/ Lead Advisor, Business Advisror Sills L3/L4
 
- Unit Manager L5
+*  Unit Manager L5
 
 ***
 L1a
